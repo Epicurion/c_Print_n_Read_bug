@@ -1,4 +1,5 @@
 # c_Print_n_Read_bug
+In my gcc 16.2.1 on ArchLinux, for gcc 15.2.0 on Ubuntu the function works. 
 ```c
 void toutEnUn(char a, char b, char c, char d, char e) {
 	printf("%c %c %c %c %c\n", a, b, c, d, e);
